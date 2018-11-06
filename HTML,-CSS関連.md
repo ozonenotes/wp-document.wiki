@@ -25,8 +25,34 @@
 	<li class="cat-item cat-item-2">カテゴリー名</li>
 </ul>
 ```
-* 現在地には current-cat というclassが付きます。
+* 現在地には `current-cat` というclassが付きます。
 
+### グローバルナビゲーションの場合
+
+```
+<nav class="header-nav">
+  <ul class="menu" id="menu-global">
+    <li class="menu-item menu-item-type-post_type menu-item-object-page menu-item-11" id="menu-item-11">
+      <a href="#">
+        HOME
+      </a>
+    </li>
+    <li class="menu-item menu-item-type-custom menu-item-object-page menu-item-12" id="menu-item-12">
+      <a href="#">
+        会社概要
+      </a>
+    </li>
+  </ul>
+</nav>
+```
+* リスト外側の div / nav 要素のid, class名は自由に設定してください。
+* ul要素ののid, class名も自由に設定可能ですが、初期値は `class="menu"` です。
+* 現在地のli要素には `current-menu-item` というclassが付きます。
+* 現在地の親ページのli要素には `current-menu-parent` というclassが付きます。
+* 現在地の先祖ページのli要素には `current-menu-ancestor` というclassが付きます。
+* 他、li要素にはWordPress上での状態やオブジェクトタイプ, ID番号などを示すclassが自動付与されます。
+* li要素へは、任意のclassを足すことができます。
+* **a要素にclassを足すフックはありませんので、li要素へのclass付与で制御してください。**
 
 ## 固定ページごとにスタイルを変えたい ##
 
