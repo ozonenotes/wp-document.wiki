@@ -27,7 +27,7 @@
 ```
 * 現在地には `current-cat` というclassが付きます。
 
-参考：[テンプレートタグ/wp list categories](https://wpdocs.osdn.jp/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%82%BF%E3%82%B0/wp_list_categories
+参考：[テンプレートタグ/wp list categories](https://wpdocs.osdn.jp/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%82%BF%E3%82%B0/wp_list_categories)
 
 ### グローバルナビゲーションの場合
 
@@ -56,7 +56,7 @@
 * li要素へは、任意のclassを足すことができます。
 * **a要素にclassを足すフックはありませんので、li要素へのclass付与で制御してください。**
 
-参考：[テンプレートタグ/wp nav menu](https://wpdocs.osdn.jp/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%82%BF%E3%82%B0/wp_nav_menu
+参考：[テンプレートタグ/wp nav menu](https://wpdocs.osdn.jp/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%82%BF%E3%82%B0/wp_nav_menu)
 
 ## 固定ページごとにスタイルを変えたい ##
 
