@@ -39,10 +39,16 @@
         HOME
       </a>
     </li>
-    <li class="menu-item menu-item-type-custom menu-item-object-page menu-item-12" id="menu-item-12">
-      <a href="#">
-        会社概要
-      </a>
+    <li class="(略) current-menu-ancestor current-menu-parent current_page_item menu-item menu-item-has-children" id="menu-item-12">
+      <a href="#">会社概要</a>
+      <ul class="sub-menu">
+        <li class="(略) current-menu-item current_page_item menu-item menu-item-21 page_item" id="menu-item-21">
+          <a href="#">今見てるページ</a>
+        </li>
+        <li class="(略) menu-item" id="menu-item-22">
+          <a href="#">沿革</a>
+        </li>
+      </ul>
     </li>
   </ul>
 </nav>
@@ -55,6 +61,7 @@
 * 他、li要素にはWordPress上での状態やオブジェクトタイプ, ID番号などを示すclassが自動付与されます。
 * li要素へは、任意のclassを足すことができます。
 * **a要素にclassを足すフックはありませんので、li要素へのclass付与で制御してください。**
+* 第2階層のul要素には `sub-menu` というclassが付きます。
 
 参考：[テンプレートタグ/wp nav menu](https://wpdocs.osdn.jp/%E3%83%86%E3%83%B3%E3%83%97%E3%83%AC%E3%83%BC%E3%83%88%E3%82%BF%E3%82%B0/wp_nav_menu)
 
