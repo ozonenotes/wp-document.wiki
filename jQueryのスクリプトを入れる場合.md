@@ -1,6 +1,6 @@
 # WordPressでjQueryコードを動かすための処理 #
 
-WordPress領域では、jQueryはWordPressに同梱のものを使用します。（WordPress4.9.4現在では、v1.12.4です）  
+WordPress領域では、jQueryはWordPressに同梱のものを使用します。（WordPress5.0.3現在では、v1.12.4です）  
 WordPress同梱のjQueryは、他のライブラリと干渉しないようにする処理が加えてあるため、自前で作成した.jsファイルの場合で以下のようなコーディングになっている場合は必ず修正してください。
 
 ## 修正前（例） ##
