@@ -1,4 +1,5 @@
-meta description, OGP, Twitter Cardsの出力は「WP Sitemanager」プラグインの機能を使用します。  
+meta description, OGP, Twitter Cardsの出力は「WP Sitemanager」プラグイン、または[Open Graph for Facebook, Google+ and Twitter Card Tags](https://ja.wordpress.org/plugins/wonderm00ns-simple-facebook-open-graph-tags/) プラグインの機能を使用します。  
+
 トップページ用（デフォルト用）の内容をご用意ください。
 
 ![wp-sitemanager_ogp.png](https://bitbucket.org/repo/bG76nj/images/4020002799-wp-sitemanager_ogp.png)
