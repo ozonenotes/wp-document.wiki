@@ -15,3 +15,4 @@
 ------
 
 - [【制作チーム向け】ディレクトリ構成](https://github.com/ozonenotes/wp-document/wiki/%E3%80%90%E5%88%B6%E4%BD%9C%E3%83%81%E3%83%BC%E3%83%A0%E5%90%91%E3%81%91%E3%80%91%E3%83%87%E3%82%A3%E3%83%AC%E3%82%AF%E3%83%88%E3%83%AA%E6%A7%8B%E6%88%90)
+- [【制作チーム向け】リリース時確認事項](https://github.com/ozonenotes/wp-document/wiki/%E3%80%90%E5%88%B6%E4%BD%9C%E3%83%81%E3%83%BC%E3%83%A0%E5%90%91%E3%81%91%E3%80%91%E3%83%AA%E3%83%AA%E3%83%BC%E3%82%B9%E6%99%82%E7%A2%BA%E8%AA%8D%E4%BA%8B%E9%A0%85)
