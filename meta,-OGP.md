@@ -2,7 +2,8 @@ meta description, OGP, Twitter Cardsの出力は「WP Sitemanager」プラグイ
 
 トップページ用（デフォルト用）の内容をご用意ください。
 
-![wp-sitemanager_ogp.png](https://bitbucket.org/repo/bG76nj/images/4020002799-wp-sitemanager_ogp.png)
+WP Sitemanager使用時の例
+![WP Sitemanager使用時の例](https://bitbucket.org/repo/bG76nj/images/4020002799-wp-sitemanager_ogp.png)
 
 ## description ##
 
